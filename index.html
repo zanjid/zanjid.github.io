@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zanji Boy Digaum, virtual assistant. Eight years in banking, now running accounts payable for a US company, and building GoHighLevel CRM systems.">
+<meta name="theme-color" content="#0b1226">
+<title>Zanji Digaum Portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for a remote virtual assistant with banking, accounts payable, customer service, recruitment and GoHighLevel CRM experience. It shows a drawn webinar-reminder automation workflow, a hire-me offer for VA or manager roles, a 12-stage sales pipeline, a swipeable gallery of funnel page screenshots, a table of twelve workflows, a credit repair pipeline design, services, a work history timeline, project write-ups, education, a bookkeeping certificate, tools and contact details. Bold black and yellow design, like a freelancer resume site or VA portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE everyday-professional: a confident VA portfolio a hiring manager scans in a minute
+   IDEA a CRM automation builder: the page reads like a workflow and pipeline from lead to client
+   PICTURE the real webinar-reminder workflow from the Cash Compound build, with a token travelling down it
+   COLOUR black ground, signal yellow #6b8fe0 as the one accent and full yellow bands, white ink; fixed in both themes
+   TYPE Archivo 700/800 + Public Sans
+   LAYOUT laptop: title and intro left, workflow card right; phone: title, workflow, buttons */
+:root{color-scheme:dark;--bg:#0b1226;--panel:#131a29;--line:#252f45;--ink:#e8edf7;--soft:#a9b4c8;--y:#6b8fe0;--yd:#5a7dcc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Public Sans",sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--y);color:var(--y)}
+.btn.p{background:var(--y);color:#0b1226}
+.btn:hover{background:var(--yd);border-color:var(--yd);color:#0b1226}
+a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;z-index:30;background:var(--y);color:#0b1226;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{left:8px}
+::selection{background:var(--ink);color:#0b1226}
+html{scrollbar-color:var(--y) var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+nav::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--p,0)*100%);background:var(--y)}
+.btn{transition:transform .25s cubic-bezier(.22,1,.36,1),background-color .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.offer article,.proj article,.wf{transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .3s}
+.offer article:hover,.proj article:hover,.wf:hover{transform:translateY(-3px)}
+.proj article:hover{border-color:var(--y)}
+.js .pipe li{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i,0)*55ms)}
+.js .pipe.in li{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,18,38,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+.logo{font:700 19px Archivo,sans-serif;text-decoration:none}
+.logo span{color:var(--y)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--soft)}
+nav ul a:hover{color:var(--y)}
+.logo{flex:none}
+nav ul li{flex:none}
+@media(max-width:600px){nav .wrap{flex-wrap:nowrap;gap:12px}nav ul{flex-wrap:nowrap;overflow-x:auto;gap:0 18px;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul a{display:block;padding:10px 2px;white-space:nowrap}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Zanji<span>.</span></a>
+    <ul>
+      <li><a href="#hire">Hire me</a></li>
+      <li><a href="#ghl">GHL work</a></li>
+            <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px)}
+.me{display:flex;align-items:center;gap:18px}
+.me img{width:84px;height:84px;flex:none;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--y);background:#1b2438}
+@media(max-width:480px){.me{flex-direction:column;align-items:flex-start;gap:12px}}
+.pitch{margin-top:14px;font:800 clamp(24px,3vw,34px)/1.1 Archivo,sans-serif;letter-spacing:-.02em;color:var(--y)}
+.role{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.role span{font:500 14px Archivo,sans-serif;padding:5px 12px;border-radius:999px;border:1px solid var(--y);color:var(--y);white-space:nowrap}
+.lede{margin-top:20px;font-size:17px;color:var(--soft);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin-top:32px;max-width:540px}
+.facts div{border-top:3px solid var(--y);padding-top:8px}
+.facts b{display:block;font:700 28px/1 Archivo,sans-serif;color:var(--y)}
+.facts span{font-size:14px;color:var(--soft)}
+.flow{background:#e9edf5;color:#111;border-radius:16px;padding:18px;position:relative;background-image:linear-gradient(#d9e0ee 1px,transparent 1px),linear-gradient(90deg,#d9e0ee 1px,transparent 1px);background-size:18px 18px;border:3px solid var(--y)}
+.flowbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#555;margin-bottom:14px;gap:8px;flex-wrap:wrap}
+.flowbar b{color:#111;font-size:14px}
+.live{display:inline-flex;align-items:center;gap:6px;background:#fff;padding:3px 9px;border-radius:999px;border:1px solid #ddd}
+.live i{width:8px;height:8px;border-radius:50%;background:#1fbf75}
+.steps{position:relative;display:grid;gap:12px}
+.steps::before{content:"";position:absolute;left:24px;top:22px;bottom:22px;border-left:2px solid #b6c1d8}
+.node{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;align-items:center;background:#f5f7fb;border:1px solid #d2d9e8;border-radius:10px;padding:6px 10px 6px 4px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.ic{width:36px;height:36px;margin-left:2px;border-radius:9px;display:grid;place-items:center;z-index:1}
+.ic svg{width:19px;height:19px;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ic.tr{background:#ece9ff}.ic.tr svg{stroke:#4b3fd1}
+.ic.wt{background:#efe8ff}.ic.wt svg{stroke:#6b2fd6}
+.ic.em{background:#e4f5ea}.ic.em svg{stroke:#1d7a45}
+.ic.op{background:#e8efff}.ic.op svg{stroke:#2f5bd8}
+.node small{display:block;font-size:12px;color:#666;line-height:1.3}
+.node strong{font-weight:600;font-size:14px;line-height:1.3}
+.node.t{border-color:#bdb7f5}
+.tok{position:absolute;left:19px;top:0;width:12px;height:12px;border-radius:50%;background:var(--y);border:2px solid #111;z-index:2}
+.note{margin-top:12px;font-size:13px;color:#555}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="main">
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="me"><img src="img/photo.jpg" alt="Portrait of Zanji Boy Digaum" width="84" height="84"><h1>Zanji Boy Digaum</h1></div>
+      <p class="pitch">Hire me as your VA.<br>Promote me to manager.</p>
+      <div class="role"><span>GoHighLevel CRM</span><span>Accounting assistant</span><span>Virtual recruiter</span><span>QuickBooks certified</span></div>
+      <p class="lede">Banker for 8 years. Now an accounting assistant for a US company. I build GoHighLevel systems on the side. You hand it over, I run it.</p>
+      <div class="cta">
+        <a class="btn p" href="#hire">Hire me as your VA</a>
+        <a class="btn" href="#hire">Hire me as a manager</a>
+      </div>
+      <div class="facts">
+        <div><b>8+ yrs</b><span>Banking at BPI</span></div>
+        <div><b>Now</b><span>Accounting Assistant, US healthcare</span></div>
+        <div><b>80</b><span>Candidate contacts sourced per shift at peak</span></div>
+      </div>
+    </div>
+    <div class="flow" role="img" aria-label="GoHighLevel workflow: webinar reminders sent when a lead registers for a webinar">
+      <div class="flowbar"><b>Webinar reminder workflow</b><span class="live"><i></i>Published</span></div>
+      <div class="steps">
+        <span class="tok" aria-hidden="true"></span>
+        <div class="node t"><div class="ic tr"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.9-4M4 13a8 8 0 0 0 14.9 4"/><path d="M4 4v4h4M20 20v-4h-4"/></svg></div><div><small>Trigger: pipeline stage changed</small><strong>Stage 4: Webinar Registered</strong></div></div>
+        <div class="node"><div class="ic em"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><small>Wait, then email and SMS</small><strong>24-hour webinar reminder</strong></div></div>
+        <div class="node"><div class="ic em"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></div><div><small>Wait, then email and SMS</small><strong>1-hour webinar reminder</strong></div></div>
+        <div class="node"><div class="ic wt"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><small>Wait, then SMS</small><strong>"We're live" message</strong></div></div>
+        <div class="node"><div class="ic op"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div><div><small>Action</small><strong>Update opportunity</strong></div></div>
+      </div>
+      <p class="note">One of the workflows from my Cash Compound GoHighLevel build.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.hire .head{margin-bottom:28px}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.offer article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.offer article.m{background:var(--y);color:#0b1226;border-color:var(--y)}
+.offer .lead{font:700 clamp(18px,2vw,22px)/1.25 Archivo,sans-serif;color:var(--ink)}
+.offer .m .lead{color:#0b1226}
+.offer h3{font-size:clamp(24px,2.6vw,30px)}
+.offer p{color:var(--soft)}
+.offer .m p{color:#16203e}
+.offer ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;flex:1}
+.offer li{padding-left:26px;position:relative}
+.offer li::before{content:"";position:absolute;left:0;top:.45em;width:16px;height:16px;background:var(--y);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.offer .m li::before{background:#0b1226}
+.offer .btn{align-self:flex-start}
+.offer .m .btn{background:#0b1226;border-color:#0b1226;color:var(--y)}
+.offer .m .btn:hover{background:var(--ink);border-color:var(--ink);color:#0b1226}
+.can{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.can li{padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--soft);white-space:nowrap}
+@media(max-width:760px){.offer{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hire" id="hire">
+  <div class="wrap">
+    <div class="head">
+      <h2>Two ways to hire me</h2>
+      <p>Start with tasks. Hand me the whole system when you're ready.</p>
+    </div>
+    <div class="offer">
+      <article>
+        <h3>Hire me as your VA</h3>
+        <p class="lead">You give the task. It's done today.</p>
+        <ul><li>Invoices, bills and payment checks in Ramp and QuickBooks</li><li>CRM updates, follow-ups and bookings in GoHighLevel</li><li>Candidate sourcing, screening and scheduling</li><li>Inbox, calendar and customer replies</li></ul>
+        <a class="btn p" href="#contact">Hire me as your VA</a>
+      </article>
+      <article class="m">
+        <h3>Hire me as a manager</h3>
+        <p class="lead">You give the goal. I build and run the system.</p>
+        <ul><li>Pipelines, funnels and automations, built end to end</li><li>An accounts payable process that closes clean every day</li><li>SOPs your team can follow, and training to match</li><li>Daily reports so you always know where things stand</li></ul>
+        <a class="btn" href="#contact">Hire me as a manager</a>
+      </article>
+    </div>
+    <ul class="can"><li>GoHighLevel</li><li>Accounts payable</li><li>Bookkeeping</li><li>Recruitment</li><li>Customer service</li><li>Admin support</li></ul>
+  </div>
+</section>
+
+<style>
+.ghl{background:var(--y);color:#0b1226}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px 48px;align-items:end;margin-bottom:32px}
+.head p{color:var(--soft);font-size:17px}
+.ghl .head p{color:#16203e}
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;counter-reset:s}
+.pipe li{list-style:none;background:#0b1226;color:var(--ink);border-radius:10px;padding:12px;min-height:84px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.pipe li b{font:700 13px Archivo,sans-serif;color:var(--y)}
+.pipe li span{font-weight:600;font-size:15px;line-height:1.3}
+.pipe li.auto{outline:3px solid #0b1226;outline-offset:3px}
+.pipe{margin:0;padding:0}
+.wfs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wf{background:#0b1226;color:var(--ink);border-radius:14px;padding:20px}
+.wf h3{margin-bottom:4px}
+.wf .trig{color:var(--y);font-weight:600;font-size:13px;margin-bottom:12px}
+.wf ol{margin:0;padding-left:20px;color:var(--soft);font-size:15px}
+.wf li{margin:4px 0}
+.legend{font:500 14px "Public Sans",sans-serif;color:#16203e}
+.sub+.legend{margin:-6px 0 12px}
+.fun{scrollbar-color:#0b1226 rgba(0,0,0,.15)}
+.tw{background:#0b1226;border-radius:14px;padding:8px 10px}
+.tw table{width:100%;border-collapse:collapse;color:var(--ink);font-size:14px}
+.tw th{text-align:left;color:var(--y);font-weight:600;padding:12px 14px;border-bottom:1px solid var(--line)}
+.tw td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+.tw td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+.tw td:first-child i{font-style:normal;color:var(--y);margin-right:8px}
+.tw tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;white-space:normal!important}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--y);font-weight:600}.stack td:first-child::before{display:none}}
+.fhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-top:44px;margin-bottom:14px}
+.fhead h3{font-size:24px}
+.fnav{display:flex;gap:8px}
+.fnav button{width:44px;height:44px;border-radius:10px;border:2px solid #0b1226;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#0b1226}
+.fnav button:hover{background:#0b1226;color:var(--y)}
+.fnav button,.lb button{display:grid;place-items:center;padding:0}
+.fnav svg,.lb button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.fun{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.fun figure{flex:0 0 min(88%,620px);scroll-snap-align:start;margin:0;background:#0b1226;color:var(--ink);border-radius:14px;overflow:hidden}
+.zoom{display:block;width:100%;padding:0;border:0;background:#080c15;cursor:zoom-in}
+.zoom img{display:block;width:100%;height:auto;aspect-ratio:1400/608;object-fit:cover}
+.fun figcaption{padding:14px 16px;font-size:14px;color:var(--soft)}
+.fun figcaption b{display:block;color:var(--y);font-size:15px;margin-bottom:2px}
+button:focus-visible{outline:3px solid #0b1226;outline-offset:3px}
+.zoom:focus-visible,.lb button:focus-visible,.fun:focus-visible,details.more summary:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+details.more summary:focus-visible{outline-color:#0b1226}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.9);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:8px}
+.lb p{color:#e8edf7;font-size:15px;text-align:center}
+.lb button{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:10px;border:2px solid var(--y);background:#0b1226;color:var(--y);font-size:22px;cursor:pointer}
+@media(max-width:960px){.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.wfs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+.pj{margin-top:8px}
+.pj+.pj{margin-top:56px;padding-top:40px;border-top:2px solid #0b1226}
+.pjh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin-bottom:18px}
+.pjh h3{font-size:clamp(22px,2.4vw,28px)}
+.pjh p{color:#16203e;font-size:15px;max-width:34em}
+.ghl .stk{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ghl .stk li{padding:4px 10px;border-radius:999px;background:#0b1226;color:var(--y);font-size:13px;font-weight:600;white-space:nowrap}
+.sub{font-size:18px;margin:30px 0 12px}
+.pipe li small{font-size:12px;color:var(--soft);line-height:1.35}
+details.more{margin-top:18px}
+details.more summary{cursor:pointer;font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid #0b1226;border-radius:10px}
+details.more summary:hover{background:#0b1226;color:var(--y)}
+details.more[open] summary{margin-bottom:14px}
+.lostr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;padding:0;list-style:none;font-size:14px}
+.lostr li{padding:5px 12px;border-radius:999px;background:#0b1226;color:#ff8a80;font-weight:600;white-space:nowrap}
+.lostr li:first-child{background:none;color:#0b1226;padding-left:0}
+</style>
+<section class="band ghl" id="ghl">
+  <div class="wrap">
+    <div class="head">
+      <h2>GoHighLevel systems I've built</h2>
+      <p>Pages, pipelines and workflows that move a stranger to a paying client without manual chasing.</p>
+    </div>
+
+    <article class="pj">
+      <div class="pjh">
+        <div><h3>Cash Compound: financial education funnel</h3><ul class="stk"><li>GoHighLevel</li><li>Zapier</li><li>Stripe</li><li>Zoom</li><li>Twilio</li><li>Google Workspace</li></ul></div>
+        <div class="fnav"><button type="button" id="fprev" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="fnext" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="fun" id="fun" tabindex="0" aria-label="Funnel page screenshots">
+        <figure><button type="button" class="zoom" data-src="img/funnel-3-landing.jpg" data-cap="Landing page: free financial education guide opt-in"><img src="img/funnel-3-landing.jpg" alt="Cash Compound landing page with a free guide opt-in form" loading="lazy" width="1400" height="608"></button><figcaption><b>1. Landing page</b> Free guide opt-in that captures the lead.</figcaption></figure>
+        <figure><button type="button" class="zoom" data-src="img/funnel-4-thankyou.jpg" data-cap="Thank-you page: guide delivered, invite to the webinar"><img src="img/funnel-4-thankyou.jpg" alt="Cash Compound thank-you page confirming the guide was sent" loading="lazy" width="1400" height="608"></button><figcaption><b>2. Thank-you page</b> Delivers the guide and invites them to the webinar.</figcaption></figure>
+        <figure><button type="button" class="zoom" data-src="img/funnel-1-registration.jpg" data-cap="Webinar registration page with a booking calendar"><img src="img/funnel-1-registration.jpg" alt="Cash Compound webinar registration page with an embedded booking calendar" loading="lazy" width="1400" height="608"></button><figcaption><b>3. Webinar registration</b> GHL calendar to pick a session.</figcaption></figure>
+        <figure><button type="button" class="zoom" data-src="img/funnel-2-confirmation.jpg" data-cap="Webinar confirmation page"><img src="img/funnel-2-confirmation.jpg" alt="Cash Compound webinar confirmation page saying you're registered" loading="lazy" width="1400" height="608"></button><figcaption><b>4. Confirmation</b> Sets up the reminder emails and texts.</figcaption></figure>
+      </div>
+      <h4 class="sub">12-stage pipeline</h4>
+      <p class="legend">Outlined stages trigger a workflow.</p>
+      <ol class="pipe" id="pipe"></ol>
+      <h4 class="sub">Key workflows</h4>
+      <div class="wfs">
+        <article class="wf"><h3>Confirmation</h3><p class="trig">Appointment status</p><ol><li>Tag and update opportunity</li><li>Confirmation email and SMS</li></ol></article>
+        <article class="wf"><h3>Webinar reminders</h3><p class="trig">Stage 4: Webinar Registered</p><ol><li>24-hour and 1-hour email and SMS</li><li>"We're live" SMS</li><li>Update opportunity</li></ol></article>
+        <article class="wf"><h3>Consultation follow-up</h3><p class="trig">Stage 5: Webinar Attended</p><ol><li>Invitation email and SMS</li><li>Follow-up email</li><li>Final complimentary consultation offer</li></ol></article>
+      </div>
+      <details class="more"><summary>See all 12 workflows</summary>
+        <div class="scroll tw"><table class="stack"><thead><tr><th>Workflow</th><th>Trigger</th><th>Main actions</th></tr></thead><tbody id="wmap"></tbody></table></div>
+      </details>
+    </article>
+
+    <article class="pj" id="credit">
+      <div class="pjh">
+        <div><h3>Credit repair: pipeline design</h3><ul class="stk"><li>13 stages</li><li>Stage automations</li><li>Lost-reason tracking</li></ul></div>
+        <p>From first contact within 5 minutes to retained client, with the goal for every stage.</p>
+      </div>
+      <ol class="pipe" id="pipe2"></ol>
+      <ul class="lostr"><li>Lost reasons:</li><li>No response</li><li>Not qualified</li><li>No show</li><li>Declined</li><li>Cancelled</li></ul>
+    </article>
+  </div>
+</section>
+
+
+<style>
+.exp{background:var(--panel);border-block:1px solid var(--line)}
+.tl{border-left:2px solid var(--y);margin-left:6px}
+.tl article{position:relative;padding:0 0 34px 28px;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:6px 32px}
+.tl article:last-child{padding-bottom:0}
+.tl article::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--y)}
+.tl article.now::before{background:var(--y)}
+.when{font:500 15px Archivo,sans-serif;color:var(--y)}
+.when span{display:block;color:var(--soft);font:400 14px "Public Sans",sans-serif;margin-top:2px}
+.tl h3{margin-bottom:8px}
+.tl p{color:var(--soft)}
+.tl ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.tl li{margin:3px 0}
+.tl li b{color:var(--ink);font-weight:600}
+@media(max-width:700px){.tl article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <div class="head">
+      <h2>Experience</h2>
+      <p>Accuracy, follow-through and confidentiality, every day.</p>
+    </div>
+    <div class="tl">
+      <article class="now">
+        <div class="when">Jun 2025 to present<span>Remote, US time zones</span></div>
+        <div><h3>Accounting Assistant, Portrait Health, Inc.</h3>
+          <p>Daily accounts payable for a US healthcare company.</p>
+          <ul><li>Turn invoice batches into coded Ramp bills and audit each against its PDF before approval</li><li>Check bills due each day, prove payment and flag anything unpaid the same day</li><li>Confirm supplier invoices are paid in the McKesson portal</li><li>Mark bills paid so the QuickBooks vs. Ramp reconciliation starts clean</li><li>Watch email and Slack hourly, sort the virtual mailroom and chase missing receipts</li></ul>
+        </div>
+      </article>
+      <article>
+        <div class="when">Jun 2024 to Jun 2025<span>Part-time to full-time, remote</span></div>
+        <div><h3>Virtual recruiter, Schyma MD Staffing</h3>
+          <p>Sourced and screened locum dentists and dental hygienists for US clinics.</p>
+          <ul><li>Up to 80 candidate contacts per 4-hour shift from Apollo, Indeed and LinkedIn</li><li>SMS outreach in RingCentral, tracking in Google Sheets</li><li>Phone screens, shortlists, interview scheduling and onboarding</li></ul>
+        </div>
+      </article>
+      <article>
+        <div class="when">Jan 2017 to Jun 2025<span>Tandag City, Surigao del Sur</span></div>
+        <div><h3>Banker, sales and loans associate, Bank of the Philippine Islands (BPI)</h3>
+          <ul><li>Opened and managed accounts and processed transactions under strict compliance</li><li>Sold savings, investment and loan products</li><li>Processed loan applications, credit checks and loan servicing</li></ul>
+        </div>
+      </article>
+      <article>
+        <div class="when">Jan 2015 to Jun 2015<span>Concentrix (formerly Convergys)</span></div>
+        <div><h3>Customer service representative, technical support</h3>
+          <ul><li>Phone, email and chat support, troubleshooting and billing disputes</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.proj article{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.thumb{background:#080c15;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:22px 16px;border-bottom:1px solid var(--line)}
+.chip{font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;background:var(--panel);border:1px solid var(--line);white-space:nowrap}
+.chip.a{background:var(--y);color:#0b1226;border-color:var(--y)}
+.arw{color:var(--y);font-weight:700}
+.pb{padding:20px;display:grid;gap:10px}
+.pb p{color:var(--soft);font-size:15px}
+.pb dl{margin:4px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px}
+.pb dt{font-weight:600}
+.pb dd{margin:0;color:var(--soft)}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <h2>More projects</h2>
+      <p>From my recruiting work.</p>
+    </div>
+    <div class="proj">
+      <article>
+        <div class="thumb"><span class="chip">Apollo</span><span class="arw">→</span><span class="chip">Google Sheets</span><span class="arw">→</span><span class="chip a">RingCentral SMS</span></div>
+        <div class="pb">
+          
+          <h3>Weekly candidate sourcing routine</h3>
+          <p>A repeatable weekly routine for sourcing locum dental providers across several US locations, from search to tracker row to first text.</p>
+          <dl><dt>Type</dt><dd>Recruiting system</dd><dt>Volume</dt><dd>Up to about 80 contacts per 4-hour shift</dd><dt>Tools</dt><dd>Apollo, Google Sheets, RingCentral</dd></dl>
+        </div>
+      </article>
+      <article>
+        <div class="thumb"><span class="chip">Apollo API</span><span class="arw">→</span><span class="chip">Apps Script</span><span class="arw">→</span><span class="chip a">Google Sheet</span></div>
+        <div class="pb">
+          
+          <h3>Apollo to Google Sheets automation</h3>
+          <p>Replacing manual copy-and-paste with Google Apps Script and the Apollo API, so new contacts land in the right location tab automatically.</p>
+          <dl><dt>Type</dt><dd>Automation</dd><dt>Design choice</dt><dd>Capped at 80 contacts a day to keep a person in the loop</dd><dt>Tools</dt><dd>Apollo API, Google Apps Script, Sheets</dd></dl>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.edu{background:var(--panel);border-block:1px solid var(--line)}
+.eg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.eg article{border-top:3px solid var(--y);padding-top:14px}
+.eg h3{font-size:19px;margin-bottom:2px}
+.eg .dt{color:var(--y);font-weight:600;font-size:13px;margin-bottom:8px}
+.eg p{color:var(--soft);font-size:15px}
+.tg{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.tg li{list-style:none;font-size:14px;padding:6px 12px;border-radius:8px;background:#080c15;border:1px solid var(--line);white-space:nowrap}
+.tg{padding:0;margin-bottom:0}
+.tgh{margin-top:40px;font-size:20px}
+.cert{margin-top:14px;border-radius:8px;overflow:hidden;max-width:320px}
+.cert img{aspect-ratio:auto;object-fit:contain}
+@media(max-width:860px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band edu" id="education">
+  <div class="wrap">
+    <div class="head">
+      <h2>Education and certification</h2>
+      <p>Studying law while working full time.</p>
+    </div>
+    <div class="eg">
+      <article><h3>Juris Doctor, College of Law</h3><p class="dt">Jan 2024 to present</p><p>Northeastern Mindanao State University (NEMSU)</p></article>
+      <article><h3>BS Business Management, major in Marketing Management</h3><p class="dt">2011 to 2015</p><p>Northeastern Mindanao State University (NEMSU)</p></article>
+      <article><h3>US Bookkeeping with QuickBooks Online Advanced</h3><p class="dt">Feb 2023, 18 hours</p><p>Certificate of completion, AZE VGS Training Consultancy Services</p><button type="button" class="zoom cert" data-src="img/certificate.jpg" data-cap="Certificate: US Bookkeeping with QuickBooks Online Advanced"><img src="img/certificate.jpg" alt="Certificate of completion for US Bookkeeping with QuickBooks Online Advanced" loading="lazy" width="640" height="453"></button></article>
+      <article><h3>Seminar for Paralegals, Legal Secretaries, Under-bar Law Graduates and Law Students</h3><p class="dt">Nov 30, 2023, virtual</p><p>Certificate of participation, Baltazar Hipolito Law Offices</p><button type="button" class="zoom cert" data-src="img/certificate-legal-seminar.jpg" data-cap="Certificate of participation: Seminar for Paralegals, Legal Secretaries, Under-bar Law Graduates and Law Students"><img src="img/certificate-legal-seminar.jpg" alt="Certificate of participation from Baltazar Hipolito Law Offices" loading="lazy" width="1000" height="708"></button></article>
+    </div>
+    <h3 class="tgh" id="tools">Tools I use</h3>
+    <ul class="tg">
+      <li>GoHighLevel</li><li>Zapier</li><li>Zoom</li><li>Calendly</li><li>Slack</li><li>Apollo</li><li>RingCentral</li><li>Indeed</li><li>LinkedIn</li><li>Salesforce</li><li>HubSpot</li><li>Asana</li><li>Kissflow</li><li>Ramp</li><li>QuickBooks Online</li><li>Stable mailroom</li><li>Microsoft 365</li><li>Google Workspace</li><li>Google Apps Script</li><li>Canva</li><li>ChatGPT, Gemini and Claude</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--y);color:#0b1226}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.contact p{margin-top:14px;color:#16203e;font-size:17px}
+.cbox{background:#0b1226;color:var(--ink);border-radius:14px;padding:24px;display:grid;gap:16px}
+.cbox dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:15px}
+.cbox dt{font-weight:600;color:var(--y)}
+.cbox dd{margin:0;overflow-wrap:anywhere}
+.cbox dd a{text-decoration:none}
+.cbox dd a:hover{text-decoration:underline}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Ready to hire me?</h2>
+      <p>VA or manager, full-time or part-time, remote. Message me today and I'll reply within a day.</p>
+    </div>
+    <div class="cbox">
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:zanjidigaum@gmail.com">zanjidigaum@gmail.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+639760939118">+63 976 093 9118</a></dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/zanjidigaum/" target="_blank" rel="noopener">linkedin.com/in/zanjidigaum</a></dd>
+        <dt>Based in</dt><dd>Tandag City, Surigao del Sur, Philippines</dd>
+      </dl>
+      <a class="btn p" href="https://www.linkedin.com/in/zanjidigaum/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Zanji Boy Digaum, Virtual Assistant</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button type="button" id="lbx" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><figure id="lbf" style="margin:0"></figure><p id="lbc"></p></div>
+
+<script>
+{
+  const stages=["New Lead","Lead Engaged","Nurturing","Webinar Registered","Webinar Attended","Consultation Booked","Consultation Completed","Proposal Sent","Client Onboarding","Active Client","Membership / Course Access","Referral Opportunity"];
+  const auto=[4,5];
+  document.getElementById('pipe').innerHTML=stages.map((s,i)=>`<li class="${auto.includes(i+1)?'auto':''}"><b>Stage ${i+1}</b><span>${s}</span></li>`).join('');
+  const wmap=[["New lead capture","Form submitted (landing page)","Create contact, add tag New Lead, create opportunity, welcome email and SMS, start nurture"],["Lead nurture sequence","Tag applied (New Lead)","5 to 10 day email and SMS sequence with value content and a webinar call to action"],["Webinar registration","Form submitted (webinar registration)","Add tag Webinar Registered, move opportunity stage, confirmation email, reminder SMS, calendar event"],["Webinar reminder","Time before webinar","SMS and email reminders 24 hours, 1 hour and 15 minutes before, with date, time and link"],["Webinar day check-in","Webinar day","\"See you soon\" SMS and email with the live webinar link"],["Webinar attendance tracking","Attended webinar (webhook or tag)","Add tag Webinar Attended, move opportunity stage, start post-webinar follow-up"],["Consultation booking","Booking link clicked or form submitted","Add tag Appointment Booked, move stage, create calendar appointment, confirmation email and SMS"],["Consultation reminder","1 day and 1 hour before appointment","SMS and email reminders with date, time and Zoom link"],["Proposal follow-up","Tag applied (Proposal Sent)","Proposal email and an email and SMS follow-up sequence that answers objections"],["Client onboarding","Opportunity stage Closed Won","Add tag Client, welcome email with next steps, onboarding task, portal access"],["Membership access","Onboarding completed","Add tag Membership Access, grant portal access, send login details and training resources"],["Referral and advocacy","Tag applied (Client)","Request a testimonial or review, share the referral program, nurture for referrals"]];
+  document.getElementById('wmap').innerHTML=wmap.map((r,i)=>`<tr><td data-l="Workflow"><i>${String(i+1).padStart(2,'0')}</i>${r[0]}</td><td data-l="Trigger">${r[1]}</td><td data-l="Main actions">${r[2]}</td></tr>`).join('');
+  const cr=[["New lead","Create opportunity, SMS, email, assign sales rep","First contact within 5 minutes"],["Contacted","Follow-up sequence, missed-call text back, voicemail drop","Get the prospect to respond"],["Qualified","Update opportunity, add tags, long-term nurture if not qualified","Qualify on credit score, collections, bankruptcy and goals"],["Consultation booked","Confirmation, calendar invite, SMS and email reminders","Reduce no-shows"],["Consultation completed","Update opportunity, follow-up sequence, follow-up task","Turn interest into enrollment"],["Enrolled / agreement signed","Send contract, collect e-signature, onboarding task","Move client into fulfillment"],["Payment received","Invoice paid, onboarding workflow, welcome sequence","Confirm active customer status"],["Onboarding completed","Notify fulfillment team, create dispute tasks","Collect ID, proof of address and credit report access"],["Dispute process started","Internal tasks, dispute tracking, status updates","Start challenging negative items"],["Active client","Monthly update emails, score tracking, task reminders","Improve credit and keep the client engaged"],["Credit improvement achieved","Success email, testimonial and review request","Celebrate wins and build trust"],["Upsell / cross-sell","New opportunity, targeted email and SMS offers","Increase lifetime value"],["Retained client","Quarterly check-ins, renewal and referral campaigns","Retain for the long run"]];
+  document.getElementById('pipe2').innerHTML=cr.map((r,i)=>`<li><b>Stage ${i+1}</b><span>${r[0]}</span><small>${r[2]}</small></li>`).join('');
+
+
+  document.querySelectorAll('.pipe').forEach(p=>[...p.children].forEach((li,i)=>li.style.setProperty('--i',i)));
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.pipe').forEach(p=>io.observe(p))}else document.querySelectorAll('.pipe').forEach(p=>p.classList.add('in'));
+  const nv=document.querySelector('nav'),prog=()=>{const m=document.documentElement.scrollHeight-innerHeight;nv.style.setProperty('--p',m>0?Math.min(1,scrollY/m):0)};
+  addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+  const steps=document.querySelector('.steps'),tok=steps&&steps.querySelector('.tok');
+  if(tok&&tok.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    let anim;
+    const run=()=>{
+      const c=[...steps.querySelectorAll('.node')].map(n=>n.offsetTop+n.offsetHeight/2-6);
+      if(anim)anim.cancel();
+      const f=i=>({transform:`translateY(${c[i]}px)`});
+      anim=tok.animate([{...f(0),offset:0},{...f(0),offset:.1},{...f(1),offset:.2},{...f(1),offset:.3},{...f(2),offset:.4},{...f(2),offset:.5},{...f(3),offset:.6},{...f(3),offset:.7},{...f(4),offset:.8},{...f(4),offset:1}],{duration:7000,iterations:Infinity,easing:'ease-in-out'});
+    };
+    run();
+    new ResizeObserver(run).observe(steps);
+  }
+  const fun=document.getElementById('fun');
+  const step=d=>{const f=fun.querySelector('figure');fun.scrollBy({left:d*((f?f.offsetWidth:300)+16),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+  document.getElementById('fprev').addEventListener('click',()=>step(-1));
+  document.getElementById('fnext').addEventListener('click',()=>step(1));
+  fun.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
+  const lb=document.getElementById('lb'),lbf=document.getElementById('lbf'),lbc=document.getElementById('lbc'),lbx=document.getElementById('lbx');
+  let last=null;
+  const close=()=>{lb.classList.remove('on');if(last)last.focus()};
+  document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{last=b;lbf.replaceChildren(Object.assign(document.createElement('img'),{src:b.dataset.src,alt:b.dataset.cap}));lbc.textContent=b.dataset.cap;lb.classList.add('on');lbx.focus()}));
+  lbx.addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='Tab'){e.preventDefault();lbx.focus()}});
+}
+</script>
+</body>
+</html>
